@@ -349,7 +349,7 @@ transform: translateY(-255%) ; z-index: 4;  transition: transform 5s ease;}
 .invitation-preview .envelope-mermaid-move img {
     position: absolute;
     left: 220px;
-    top: 150px;
+    top: 280px;
     z-index: 2;
 
     max-width: 55%;
