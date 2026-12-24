@@ -226,10 +226,11 @@ h1 em, h2 em {
 }
 
 .tap-hint { 
-   position: relative; 
+   position: relative;
+    white-space: nowrap;
+    font-size: clamp(10px, 2.5vw, 14px);
    margin: 18px 0 0; 
    color: #75508b; 
-   font-size: .75rem; 
    font-weight: 700; 
    letter-spacing: .22em; 
    display: inline-block; 
