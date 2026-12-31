@@ -768,6 +768,7 @@ transform: translateY(-255%) ; z-index: 4;  transition: transform 5s ease;}
   .guest-list-card:last-child { grid-column: auto; }
   .guest-list-card h3 { min-height: 0; }
 }
+
 .underwater-plants {
   position: absolute;
   inset: 0;
@@ -1097,7 +1098,7 @@ transform: translateY(-255%) ; z-index: 4;  transition: transform 5s ease;}
   .rsvp-celebration-message { font-size: .72rem; }
   .gallery-lightbox { padding: 4vh 3vw; }
   .gallery-lightbox-close { top: 12px; right: 12px; }
-}
+
 .plant-1 {
     top: 25%;
     width: 100px;
@@ -1121,6 +1122,7 @@ transform: translateY(-255%) ; z-index: 4;  transition: transform 5s ease;}
     width: 250px;
     right: 20%;
   }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .rsvp-pop-bubble, .rsvp-pop-bubble.is-popping,
