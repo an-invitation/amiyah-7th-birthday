@@ -789,15 +789,15 @@ transform: translateY(-255%) ; z-index: 4;  transition: transform 5s ease;}
 .plant-1 {
   right: 2px;
   top: 16.1%;
-  width: 35%;
-  max-height: 35%;
+  width: 25%;
+  max-height: 25%;
 }
 
 .plant-2 {
   left: 2px;
   top: 16.5%;
-  width: 35%;
-  max-height: 35%;
+  width: 25%;
+  max-height: 25%;
 }
 
 .plant-3 {
@@ -1100,26 +1100,26 @@ transform: translateY(-255%) ; z-index: 4;  transition: transform 5s ease;}
   .gallery-lightbox-close { top: 12px; right: 12px; }
 
 .plant-1 {
-    top: 25%;
+    top: 24.8%;
     width: 100px;
     right: 1px;
   }
 
   .plant-2 {
-    top: 60.6%;
+    top: 61%;
     width: 100px;
-    left: 230px;
+    left: 250px;
   }
 
   .plant-3 {
-    top: 73%;
+    top: 74%;
     width: 100px;
     right: 1px;
   }
 
   .plant-4 {
-    top: 95%;
-    width: 250px;
+    top: 96%;
+    width: 280px;
     right: 20%;
   }
 }
