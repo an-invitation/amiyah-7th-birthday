@@ -411,7 +411,7 @@ transform: translateY(-255%) ; z-index: 4;  transition: transform 5s ease;}
 }
 
 .main-invitation { position: relative; isolation: isolate; overflow: clip; background: #fffafd; }
-.main-invitation > :not(.ambient-bubbles):not(.bubble-gif-layer):not(.mermaid-swimmers) { position: relative; z-index: 1; }
+.main-invitation > :not(.ambient-bubbles):not(.bubble-gif-layer):not(.mermaid-swimmers):not(.underwater-plants) { position: relative; z-index: 1; }
 .ambient-bubbles, .bubble-gif-layer { position: absolute; z-index: 3; inset: 0; overflow: hidden; pointer-events: none; }
 
 
@@ -768,6 +768,53 @@ transform: translateY(-255%) ; z-index: 4;  transition: transform 5s ease;}
   .guest-list-card:last-child { grid-column: auto; }
   .guest-list-card h3 { min-height: 0; }
 }
+.underwater-plants {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 60%;
+}
+
+.underwater-plants .plant {
+  position: absolute;
+  display: block;
+  height: auto;
+  max-width: none;
+  object-fit: contain;
+}
+
+.plant-1 {
+  right: 2px;
+  top: 16.1%;
+  width: 35%;
+  max-height: 35%;
+}
+
+.plant-2 {
+  left: 2px;
+  top: 16.5%;
+  width: 35%;
+  max-height: 35%;
+}
+
+.plant-3 {
+  right: 5px;
+  top: 79%;
+  width: 35%;
+  max-height: 35%;
+}
+
+.plant-4 {
+  position: absolute;
+  top: 92%;
+  left: 50%;
+  width: 65%;
+  max-height: 65%;
+  object-fit: fill;
+  transform: translateX(-50%);
+}
 
 .site-header {
   position: sticky;
@@ -1051,6 +1098,30 @@ transform: translateY(-255%) ; z-index: 4;  transition: transform 5s ease;}
   .gallery-lightbox { padding: 4vh 3vw; }
   .gallery-lightbox-close { top: 12px; right: 12px; }
 }
+.plant-1 {
+    top: 25%;
+    width: 100px;
+    right: 1px;
+  }
+
+  .plant-2 {
+    top: 60.6%;
+    width: 100px;
+    left: 230px;
+  }
+
+  .plant-3 {
+    top: 73%;
+    width: 100px;
+    right: 1px;
+  }
+
+  .plant-4 {
+    top: 95%;
+    width: 250px;
+    right: 20%;
+  }
+
 @media (prefers-reduced-motion: reduce) {
   .rsvp-pop-bubble, .rsvp-pop-bubble.is-popping,
   .rsvp-pop-particles span, .underwater-transition, .transition-bubble {
