@@ -788,21 +788,21 @@ transform: translateY(-255%) ; z-index: 4;  transition: transform 5s ease;}
 
 .plant-1 {
   right: 2px;
-  top: 16.1%;
+  top: 16.9%;
   width: 25%;
   max-height: 25%;
 }
 
 .plant-2 {
   left: 2px;
-  top: 16.5%;
+  top: 17.2%;
   width: 25%;
   max-height: 25%;
 }
 
 .plant-3 {
   right: 5px;
-  top: 79%;
+  top: 80%;
   width: 35%;
   max-height: 35%;
 }
@@ -1100,25 +1100,25 @@ transform: translateY(-255%) ; z-index: 4;  transition: transform 5s ease;}
   .gallery-lightbox-close { top: 12px; right: 12px; }
 
 .plant-1 {
-    top: 24.8%;
+    top: 24.7%;
     width: 100px;
     right: 1px;
   }
 
   .plant-2 {
-    top: 61%;
+    top: 62%;
     width: 100px;
-    left: 250px;
+    left: 270px;
   }
 
   .plant-3 {
-    top: 74%;
+    top: 72%;
     width: 100px;
     right: 1px;
   }
 
   .plant-4 {
-    top: 96%;
+    top: 94%;
     width: 280px;
     right: 20%;
   }
