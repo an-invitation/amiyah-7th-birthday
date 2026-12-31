@@ -1106,13 +1106,13 @@ transform: translateY(-255%) ; z-index: 4;  transition: transform 5s ease;}
   }
 
   .plant-2 {
-    top: 62%;
+    top: 61.8%;
     width: 100px;
-    left: 270px;
+    right: 1px;
   }
 
   .plant-3 {
-    top: 72%;
+    top: 74%;
     width: 100px;
     right: 1px;
   }
